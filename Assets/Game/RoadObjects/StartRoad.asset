@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77d968be0b2bf704488c833b65349960, type: 3}
+  m_Name: StartRoad
+  m_EditorClassIdentifier: Assembly-CSharp::RoadsCollector
+  roadPrefab: {fileID: 919132149155446097, guid: 9a1f961c36f63c446a60d9b241c18acc, type: 3}
+  startPoint: {fileID: 8625402826499873395, guid: 9a1f961c36f63c446a60d9b241c18acc, type: 3}
+  endPoint: {fileID: -3975751568591405857, guid: 9a1f961c36f63c446a60d9b241c18acc, type: 3}
